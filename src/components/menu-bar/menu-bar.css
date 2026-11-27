@@ -236,3 +236,15 @@
     color: $ui-white !important;
     text-decoration: none;
 }
+
+/* SmileyMod: yellow menu bar with dark text for readability. */
+.menu-bar,
+[theme="dark"] .menu-bar {
+    background-color: #FFD500;
+    color: #222;
+}
+
+.menu-bar .menu-bar-item,
+.menu-bar .menu-item-link {
+    color: #222 !important;
+}
