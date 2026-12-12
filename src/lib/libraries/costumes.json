@@ -4357,6 +4357,19 @@
         "rotationCenterY": 138
     },
     {
+        "name": "Dave",
+        "tags": [
+            "people",
+            "human"
+        ],
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "rotationCenterX": 0,
+        "rotationCenterY": 0,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "images/dave.svg"
+    },
+    {
         "name": "Ddededodediamante",
         "tags": [
             "people",
