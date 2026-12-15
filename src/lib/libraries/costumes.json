@@ -1,5 +1,89 @@
 [
     {
+        "name": "Cheeseburhurger",
+        "tags": [
+            "food",
+            "burger",
+            "kylomask"
+        ],
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "rotationCenterX": 0,
+        "rotationCenterY": 0,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "images/kylomask/Cheeseburhurger.svg"
+    },
+    {
+        "name": "Clam",
+        "tags": [
+            "animals",
+            "clam",
+            "kylomask"
+        ],
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "rotationCenterX": 0,
+        "rotationCenterY": 0,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "images/kylomask/Cheeseburhurger.svg"
+    },
+    {
+        "name": "Fish",
+        "tags": [
+            "animals",
+            "fish",
+            "kylomask"
+        ],
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "rotationCenterX": 0,
+        "rotationCenterY": 0,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "images/kylomask/Cheeseburhurger.svg"
+    },
+    {
+        "name": "Hamburger",
+        "tags": [
+            "food",
+            "burger",
+            "kylomask"
+        ],
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "rotationCenterX": 0,
+        "rotationCenterY": 0,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "images/kylomask/Cheeseburhurger.svg"
+    },
+    {
+        "name": "Lord PenguinJam",
+        "tags": [
+            "people",
+            "art",
+            "kylomask"
+        ],
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "rotationCenterX": 0,
+        "rotationCenterY": 0,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "images/kylomask/Cheeseburhurger.svg"
+    },
+    {
+        "name": "Uuuuuuuuuuuuuuuu",
+        "tags": [
+            "food",
+            "pancakes",
+            "kylomask"
+        ],
+        "bitmapResolution": 1,
+        "dataFormat": "svg",
+        "rotationCenterX": 0,
+        "rotationCenterY": 0,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "images/kylomask/Cheeseburhurger.svg"
+    },
+    {
         "name": "Aae-a",
         "tags": [
             "drawing"

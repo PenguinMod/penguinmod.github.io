@@ -1,5 +1,48 @@
 [
     {
+        "name": "borp",
+        "tags": [
+            "effect",
+            "effects",
+            "wacky",
+            "kylomask"
+        ],
+        "dataFormat": "",
+        "md5ext": "sound.wav",
+        "rate": 44100,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "sounds/kylomask/borp.wav"
+    },
+    {
+        "name": "Demonic",
+        "tags": [
+            "effect",
+            "effects",
+            "monster",
+            "wacky",
+            "kylomask"
+        ],
+        "dataFormat": "",
+        "md5ext": "sound.wav",
+        "rate": 44100,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "sounds/kylomask/Demonic.wav"
+    },
+    {
+        "name": "Whimsy",
+        "tags": [
+            "effect",
+            "effects",
+            "wacky",
+            "kylomask"
+        ],
+        "dataFormat": "",
+        "md5ext": "sound.wav",
+        "rate": 44100,
+        "fromPenguinModLibrary": true,
+        "libraryFilePage": "sounds/kylomask/Whimsy.wav"
+    },
+    {
         "name": "8-bit Dance",
         "tags": [
             "8-bit",
