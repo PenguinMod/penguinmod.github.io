@@ -84,6 +84,7 @@ import jwScopeExtensionThumb from './penguinmod/extensions/jwScope.svg';
 import jwXMLExtensionIcon from './penguinmod/extensions/jwXML.svg';
 import jwPointerExtensionThumb from './penguinmod/extensions/jwPointer.svg';
 import jwIntExtensionThumb from './penguinmod/extensions/jwInt.svg';
+import jwKylomaskExtensionThumb from './penguinmod/extensions/jwKylomask.svg';
 
 import iygPerlinNoiseExtensionIcon from './penguinmod/extensions/perlinnoisebanner.png';
 
@@ -189,6 +190,15 @@ const IsLocal = String(window.location.href).startsWith(`http://localhost:`);
 const IsLiveTests = urlParams.has('livetests');
 
 const menuItems = [
+    {
+        name: 'Kylomask',
+        extensionId: 'jwKylomask',
+        iconURL: jwKylomaskExtensionThumb,
+        tags: ['penguinmod'],
+        description: 'Cool blocks that should be used in every project!',
+        extDeveloper: 'KylomaskGamer',
+        featured: true
+    },
     {
         name: (
             <FormattedMessage
