@@ -176,8 +176,8 @@ module.exports = [
                 title: 'PebbleMod - Playground', ...htmlWebpackPluginCommon
             }),
             new HtmlWebpackPlugin({
-                chunks: ['player'], template: 'src/playground/index.ejs', filename: 'index.html',
-                title: 'PebbleMod - A mod of PenguinMod', ...htmlWebpackPluginCommon
+                chunks: ['editor'], template: 'src/playground/index.ejs', filename: 'index.html',
+                title: 'PebbleMod - Editor', ...htmlWebpackPluginCommon
             }),
             new HtmlWebpackPlugin({
                 chunks: ['fullscreen'], template: 'src/playground/index.ejs', filename: 'fullscreen.html',
