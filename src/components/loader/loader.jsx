@@ -67,6 +67,68 @@ const messages = defineMessages({
     }
 });
 
+const UTList = [
+    'Minecraft is amazing!',
+    'Evil larry will come into your closet at night.',
+    'Why are you here, please, say hello for no reason',
+    'heheheh, i see you',
+    'freaky billy, that one is watching you',
+    'I jumped into the amazing place',
+    'Do you like dogs?',
+    'Who are reading dese tips?',
+    'I like turtles',
+    'Did you know? The earth is flat!',
+    'Why is the sky blue?',
+    'I love cats!',
+    'Did you know? you are special!',
+    'Why did the chicken cross the road?',
+    'I am watching you sleep',
+    'Do you like pancakes?',
+    'Why is water wet?',
+    'Have you ever seen a unicorn?',
+    'Do you believe in magic?',
+    'Why do we dream?',
+    'this was made by KeyeTheWizard',
+    'Did you know? KeyeTheWizard has made a lot of websites?',
+    'weird tips are weird',
+    'I am a loader tip',
+    'Loading the loading screen… loading the loading',
+    'there is a lot of these "tips", there are exactly {LENGTH} of them',
+    'eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee',
+    'PebbleMod is cool',
+    '@carters3421 on Scratch made the Purple Square Guy Sprite, its basically his mascot!',
+    'Also check out <a style="color: lightgray;" href="https://www.ampmod.dev/">AmpMod</a>!',
+    'PebbleMod is based off the source code of PenguinMod, which is based off TurboWarp, which is based off Scratch. M O D C E P T I O N.',
+    'Crazy? I was crazy once. They locked me in a room, a rubber room. A rubber room with rats. And rats make me crazy.',
+    "Snail IDE.",
+    "I LOVE PENGUINMOD, AMPMOD, LIBREKITTEN, OMNIBLOCKS, SNAIL IDE AND ELECTRAMOD!!!",
+    "In 2089, literally nothing will happen.",
+    "Did you know? You can post your projects outside of the Snail IDE community. You can check it out.",
+    "number 15 burger king foot lettuce",
+    "nmsderp the goat",
+    "Dogs",
+    "penguinmod:menguinpod, pebblemod:mebblepod",
+    "If the creator of PebbleMod (ktw44) enjoys your project, he will give you the COOL badge.",
+    "The first project to be uploaded on PebbleMod that still exists is (idk) keep in mind this lasted through over 3 server changes",
+    "PebbleMod Noticed ScratchDaPony :)",
+    "@redspacecat is remaking Geometry Dash in Snail IDE, with level sharing!",
+    "Blud is reading this tip 💀💀💀",
+    "Dogs are cool.",
+    "Suprising fact: PebbleMod used to have inconsistent coloring. :O",
+    "T̸̮͎̿̏̇̾̑̒̑͐͠͠͝h̷̨͕̤͔̻̅̽̔́͋͐͑̄̈́̊̈́̕͘͘͠e̷͕̺͛͌̂͑͆́̈̀̽͂̄͋̉̈́ ̶̛̦̙͋̅͑̀̀͆̈́͋̃͆̕͘͜͝͝ṡ̸̛̮̺̣̻͖̥̀̓́̊͐̆̃̍̓̋̕͘͝ṅ̴̠͈̣͈̼͎͕͇̥̥̺͚͍͙̒̇̈́͝a̵̩̮͓̭̰͊̈́̑ͅi̴̢͙̖͍̘̙̭͕̺̩̙̼͊̃̂̓̆̅̂͋ļ̸̟̻̾͐̿̈́̋̓́̽̋̅̅̿̚̕͠s̵̬̥͑͑͊͝ ̷̢͈̲̹͇̪̹̤̯̟͚͍̣̭͈̐̌̀́́̈́̚ẅ̴̧̟͚̦͇͇̲̼̜̻̗̣̣̤́̂̾̉ͅi̵̭̰̘̽̆ļ̵̮̜̥̗̞̼̼̈́̓́l̶͍͌͋̅̔͘̚ ̴̛̛̖̪̗̗̞͓̱̱̻͔͈̗̘̉̄̋̐͐͘̚͜ͅr̵̡̧̫͍̭̩͒͌̈́̎̎͒͂̇̕ḯ̴̛̛̖̜͔̖͍̦̗͇̎̿̍͜͜ŝ̵̪̗͔͍̣͙͙͓̋̾̒̈́e̸̥̠͇̲̟̭͓͊ ̶̜͕̹̺͆͒͑̊̽̉͊̓͆̆̎̃̕͝ư̵̺͔͇̖̰̹̥̗̅̉͐̋̽͋̋̿̋p̸͍̫̿̄͗̏̐̈́ͅ.̷͔̰͕͚̹͉̲̍̈́",
+    "Maybe in another universe, dogss will lose bones.",
+    "A snail (or was it Bibi?) just ate your soul. /j (or is it?)",
+    '<a style="color: lightgray;" href="https://scratch.mit.edu/users/Keyethewizard44/">KeyeTheWizard was here.</a>',
+    'oh no cringe',
+    'me when i wake up in the middle of the night<br/><img src="https://corsproxy.io/?https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FFZyQ8-eagAAunGr%3Fformat%3Djpg%26name%3Dmedium" width="50" height="50"/>',
+    'The name of PebbleMod was inspired by an old Scratch 1.4 mod <small>(not gandi ide)</small>',
+    '3 mods deep!'
+];
+
+// Replace the placeholder with the actual length
+UTList[25] = UTList[25].replace('{LENGTH}', UTList.length);
+let unhelpfulTip = UTList[Math.floor(Math.random() * UTList.length)]; // abrivated into UT for "unhelpful tips"
+
 class LoaderComponent extends React.Component {
     constructor (props) {
         super(props);
@@ -163,6 +225,9 @@ class LoaderComponent extends React.Component {
                             className={styles.messageContainerInner}
                             ref={this.messageRef}
                         />
+                    </div>
+                    <div>
+                    <div>{unhelpfulTip}</div>
                     </div>
                     {!isScratchDesktop() && (
                         <div className={styles.twProgressOuter}>
