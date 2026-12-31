@@ -274,7 +274,7 @@ class Interface extends React.Component {
     }
     handleUpdateProjectTitle (title, isDefault) {
         if (isDefault || !title) {
-            document.title = `PebblwMod - ${this.props.intl.formatMessage(messages.defaultTitle)}`;
+            document.title = `PebbleMod - ${this.props.intl.formatMessage(messages.defaultTitle)}`;
         } else {
             document.title = `${title} - PebbleMod`;
         }
