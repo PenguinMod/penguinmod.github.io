@@ -158,7 +158,7 @@ const Footer = () => (
                     </a>
                     <a href="https://penguinmod.com/donate">
                         <FormattedMessage
-                            defaultMessage="Donate to PenguinMod devs"
+                            defaultMessage="Donate to PenguinMod developers"
                             description="Donation link in footer"
                             id="tw.footer.donate"
                         />
