@@ -519,7 +519,7 @@ class Interface extends React.Component {
                                             />
                                             <FormattedMessage
                                                 defaultMessage="View Project on PenguinMod"
-                                                description="Report project button in the project viewer"
+                                                description="View the PebbleMod project to the PenguinMod project in the project viewer"
                                                 id="pm.projectFooter.reportProject"
                                             />
                                         </a>
