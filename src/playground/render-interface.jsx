@@ -165,9 +165,9 @@ const Footer = () => (
                     </a>
                 </div>
                 <div className={styles.footerSection}>
-                    <a href="https://studio.penguinmod.com/PenguinMod-Packager">
+                    <a href="https://pebblemod.github.io/packager">
                         {/* Do not translate */}
-                        {'PenguinMod Packager'}
+                        {'PebbleMod Packager'}
                     </a>
                     <a href="https://desktop.turbowarp.org/">
                         {/* Do not translate */}
@@ -198,26 +198,26 @@ const Footer = () => (
                 <div className={styles.footerSection}>
                     <a href="https://penguinmod.com/terms">
                         <FormattedMessage
-                            defaultMessage="Terms of Service"
+                            defaultMessage="PenguinMod Terms of Service"
                             description="Link to Terms of Service"
                             id="pm.terms"
                         />
                     </a>
                     <a href="https://penguinmod.com/privacy">
                         <FormattedMessage
-                            defaultMessage="Privacy Policy"
+                            defaultMessage="PenguinMod Privacy Policy"
                             description="Link to privacy policy"
                             id="tw.privacy"
                         />
                     </a>
-                    <a href="https://github.com/PenguinMod/PenguinMod-Home/issues">
+                    <a href="https://scratch.mit.edu/projects/1308535117/">
                         <FormattedMessage
                             defaultMessage="Feedback & Bugs"
                             description="Link to feedback/bugs page"
                             id="tw.feedback"
                         />
                     </a>
-                    <a href="https://github.com/PenguinMod">
+                    <a href="https://github.com/PebbleMod">
                         <FormattedMessage
                             defaultMessage="Source Code"
                             description="Link to source code"
@@ -376,7 +376,7 @@ class Interface extends React.Component {
                             {(!extraProjectInfo.accepted) && (
                                 <div className={styles.remixWarningBox}>
                                     <p>
-                                        This project is currently under review.
+                                        This project is currently under review on PenguinMod. It maybe not safe on PebbleMod.
                                         Content may not be suitable for all ages,
                                         and you should be careful when running the project.
                                     </p>
@@ -501,7 +501,7 @@ class Interface extends React.Component {
                                                 alt="!"
                                             />
                                             <FormattedMessage
-                                                defaultMessage="Report"
+                                                defaultMessage="Report in PenguinMod"
                                                 description="Report project button in the project viewer"
                                                 id="pm.projectFooter.reportProject"
                                             />
