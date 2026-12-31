@@ -507,6 +507,22 @@ class Interface extends React.Component {
                                                 id="pm.projectFooter.reportProject"
                                             />
                                         </a>
+                                          <a
+                                            target="_blank"
+                                            rel="noreferrer"
+                                            href={`https:/studio.penguinmod.com/${projectId}`}
+                                            className={styles.reportLink}
+                                        >
+                                            <img
+                                                src="viewinpm.png"
+                                                alt="!"
+                                            />
+                                            <FormattedMessage
+                                                defaultMessage="View Project on PenguinMod"
+                                                description="Report project button in the project viewer"
+                                                id="pm.projectFooter.reportProject"
+                                            />
+                                        </a>
                                     </div>
                                 </div>
                             )}
