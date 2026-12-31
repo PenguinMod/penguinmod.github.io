@@ -68,18 +68,14 @@ const Credits = () => (
             <h2>Thank you</h2>
             <p>
                 Without TurboWarp and PenguinMod, PebbleMod may have never existed.
-                Thank you to everyone who worked on Scratch and TurboWarp,
+                Thank you to everyone who worked on Scratch, TurboWarp and PenguinMod,
                 you have made many people finally be able to make whatever they can imagine.
             </p>
             <a href="https://scratch.mit.edu/donate">
                 Donate to support Scratch.
             </a>
             <br></br>
-            {/* TurboWarp no longer accepts donations */}
-            {/* <br></br>
-            <a href="https://github.com/sponsors/GarboMuffin">
-                Donate to support TurboWarp.
-            </a> */}
+
             <h2>Our Supporters</h2>
             <p>
                 We rely on the support of our users to keep running parts of the website for free.
@@ -94,8 +90,8 @@ const Credits = () => (
             <p><i>The list order is randomized on each refresh.</i></p>
             <h2>Contributors</h2>
             <p>
-                PenguinMod is made by a small bunch of developers.
-                A list is below, but you can also check <a href="https://github.com/orgs/PenguinMod/people">our GitHub</a> incase this one is out of date.
+                PebbleMod is only made by KeyeTheWizard.
+                A list is below, but you can also check <a href="https://github.com/orgs/PebbleMod/people">our GitHub</a> incase this one is out of date.
             </p>
             <UserList users={UserData.pmDevelopers} />
             <p><i>The list order is randomized on each refresh.</i></p>
@@ -114,7 +110,7 @@ const Credits = () => (
         </section>
         <section>
             <h2>GitHub Pages</h2>
-            <p>We currently use <a href="https://pages.github.com/">GitHub Pages</a> to host PenguinMod.</p>
+            <p>We currently use <a href="https://pages.github.com/">GitHub Pages</a> to host PebbleMod.</p>
             <a href="https://pages.github.com/">
                 <img
                     src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/collections/github-pages-examples/github-pages-examples.png"
@@ -137,11 +133,11 @@ const Credits = () => (
             </p>
             <h2>Server Host</h2>
             <p>
-                PenguinMod's Project Sharing server is currently hosted by{" "}
-                <a href="https://github.com/ianyourgod">ianyourgod</a>.<br></br>
-                <a href="https://github.com/ianyourgod">
+                PebbleMod's Project Sharing server is currently hosted by{" "}
+                <a href="https://github.com/amadoucdiop-sketch">amadoucdiop-sketch</a>.<br></br>
+                <a href="https://github.com/amadoucdiop-sketch">
                     <img
-                        src="https://avatars.githubusercontent.com/u/104151459?v=4"
+                        src="https://avatars.githubusercontent.com/u/237458872?v=4"
                         style={{ width: "128px" }}
                     ></img>
                 </a>
@@ -197,7 +193,7 @@ const Credits = () => (
             </p>
         </section>
         <section>
-            <h1>PenguinMod & TurboWarp</h1>
+            <h1>PebbleMod, PenguinMod & TurboWarp</h1>
         </section>
         <section>
             <h2>Extensions</h2>
